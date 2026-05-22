@@ -98,6 +98,7 @@ function main(){
 
 }
 
+<<<<<<< HEAD
 main();
 
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
@@ -271,3 +272,6 @@ function checkout(){
 
     updateCartCount();
 }
+=======
+main();
+>>>>>>> 138a8786fd8dd0631c875bf3ffa90c07d72a7aa5
